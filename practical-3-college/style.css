@@ -1,0 +1,115 @@
+/* General Reset & Base Font */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f7fb;
+    color: #222222;
+}
+
+/* Header */
+header {
+    background-color: #1a365d;
+    color: #ffffff;
+    text-align: center;
+    padding: 25px 15px;
+    border-bottom: 4px solid #3182ce;
+}
+
+header h1 {
+    margin: 0;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 28px;
+}
+
+.tagline {
+    margin: 8px 0 0;
+    font-size: 15px;
+    color: #dbeafe;
+}
+
+/* Navigation Menu */
+nav {
+    background-color: #2c5282;
+    text-align: center;
+    padding: 12px;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    margin: 0 18px;
+    padding: 8px 14px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 4px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+/* Hover Effect on Navigation Links */
+nav a:hover {
+    background-color: #f6e05e;
+    color: #1a365d;
+}
+
+/* Welcome Section */
+.welcome {
+    max-width: 850px;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: #ffffff;
+    border: 2px solid #cbd5e1;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.welcome h2 {
+    color: #1a365d;
+    font-family: Georgia, serif;
+    margin-top: 0;
+}
+
+/* Courses Section */
+.courses-section {
+    max-width: 950px;
+    margin: 20px auto 40px;
+    padding: 0 15px;
+    text-align: center;
+}
+
+.courses-section h2 {
+    color: #1a365d;
+    font-family: Georgia, serif;
+    margin-bottom: 20px;
+}
+
+.course-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.course-box {
+    flex: 1;
+    min-width: 240px;
+    background-color: #ebf8ff;
+    border: 2px solid #3182ce;
+    border-radius: 8px;
+    padding: 20px;
+}
+
+.course-box h3 {
+    margin-top: 0;
+    color: #1a365d;
+    font-family: "Trebuchet MS", sans-serif;
+}
+
+/* Footer */
+footer {
+    background-color: #1a365d;
+    color: #ffffff;
+    text-align: center;
+    padding: 15px;
+    font-size: 14px;
+}
